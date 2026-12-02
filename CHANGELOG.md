@@ -1,3 +1,41 @@
+## 2.11.0
+
+### Features
+- Improved VoiceOver support on the lab test screens, including lab test activation, products and results
+- Improved VoiceOver support in appointment booking, including date and time selection, comments and the medical history questionnaire
+- Improved VoiceOver support: headings are now announced as headings and can be reached with the headings rotor, instead of reading out a "heading" hint
+- Documentation: Added a single iOS project setup guide (Info.plist permissions, NFC capability, NFC localization file) shared by all platforms
+- Documentation: Added a guide on using IA SDK components (e.g. `IAProductGrid`), explaining how to handle SDK initialization and prerequisites
+- Improved VoiceOver support in the date picker, announcing the selectable date range and guiding users through picking and confirming a date
+- Updated the prescription card design in the cart, checkout and order details
+- Added the legal guarantee ("Gewährleistung") screen with the EU notice, linked from the legal footer
+- Added the medical supply (Sanitätshaus) flow to photo prescriptions: for pharmacies with the service enabled, users see an explanation screen, give consent and choose a medical supply store (preselected by the pharmacy or searched nearby)
+- Added medical supply data sharing to the data processing screen, letting users review and withdraw their Sanitätshaus consents
+- Updated the CardLink "NFC tag lost" error message with a new design and text
+
+### Fixes
+- Fixed CardLink showing a misleading error when the NFC scan can't start (e.g. because of a phone case); it now explains the cause and how to fix it
+- Fixed the padding of the save card bottom sheet in the CardLink flow
+- Fixed the navigation bar title being slightly off-center when buttons are shown
+- Fixed VoiceOver on screens with a custom navigation bar (e.g. pharmacy search) not announcing the screen title as a heading first, as on other screens
+- Updated form input validation rules for names, emails and other fields
+- Fixed the pharmacy search filter button not matching the search field height at large text sizes
+- Fixed the IACartButton keeping its 56 pt size instead of shrinking to a smaller frame set by the host app
+- Fixed the CardLink phone number field closing again right after tapping the edit button
+- Fixed CardLink showing a misleading connection error when the pharmacy has no active CardLink subscription; a dedicated error message is now shown
+
+### Public API changes
+- ⚠️ Moved the `Pharmacy` child types (e.g. `Contact`, `Location`, `Delivery`) into `Pharmacy`, use `Pharmacy.Contact` etc. instead; `PharmacyCompanyOwner` is now `Pharmacy.CompanyOwner`
+- ⚠️ Removed `Prescription.init(cardLinkEPrescription:)` from the public API
+- ⚠️ Removed `Prescription.authorizationDate`, `formattedAuthorizationDate`, `isOlderThan(days:referenceDate:)`, `displayTitle` and `regulationTypeLabel` from the public API
+- ⚠️ Added `medicalSupplyPartner` parameter (no default value) to `Pharmacy.init`, pass `nil` or a `MedicalSupplyPartner` when creating a `Pharmacy`
+- Added `sessionNotStartedError` case to `TechnicalEvent`
+- Changed the default of `SDKConfiguration.UIConfiguration.supportsLiquidGlass` to `true`; set it to `false` if the host app runs in Liquid Glass compatibility mode (`UIDesignRequiresCompatibility`)
+- Added `Hashable` conformance to `IAProductGridType`
+- Added `MedicalSupplyPartner` and the `Pharmacy.medicalSupplyPartner` property
+- Added `allowsMedicalAid` property to `Pharmacy.AppointmentBookingServices`
+- Added `TechnicalEvent.trackPartnerPharmacyIdentifierNotFound` case
+
 ## 2.10.1
 
 ### Features
