@@ -46,15 +46,15 @@ let package = Package(
         // IOSKit
         .binaryTarget(
             name: "IOSKit",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IOSKit-2.11.0.xcframework.zip",
-            checksum: "a450d929226d373faf4eb30c2213310a062bc1e19446d41bc70cc072a0fe3c44"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IOSKit-2.12.0-beta.368.xcframework.zip",
+            checksum: "aab6997ff61ace62be2585e6bfc2db9d763d9dde7bf1fe92ca49fdb099d106d3"
         ),
         
         // IACore
         .binaryTarget(
             name: "IACore",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IACore-2.11.0.xcframework.zip",
-            checksum: "2b8b64cb5bd72d57f695c35ba1374b6234f94a46fe7f8ab1eaccea2e463f0581"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IACore-2.12.0-beta.368.xcframework.zip",
+            checksum: "0368509c0a75721c4b726a13bd1cb2bf1955b8bf6414652384d981967ea9708c"
         ),
         .target(
             name: "IACoreWrapper",
@@ -69,8 +69,8 @@ let package = Package(
         // IAOverTheCounter
         .binaryTarget(
             name: "IAOverTheCounter",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IAOverTheCounter-2.11.0.xcframework.zip",
-            checksum: "29716fcae2afc2e7a00eae919e863f0dfa07bcb02c29f1e5a20f7c6047a8522a"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IAOverTheCounter-2.12.0-beta.368.xcframework.zip",
+            checksum: "c60cb48448a179f2e36408e4d97586a8369de2c35d54b02568b89bdcf260516b"
         ),
         .target(
             name: "IAOverTheCounterWrapper",
@@ -85,8 +85,8 @@ let package = Package(
         // IAOrdering
         .binaryTarget(
             name: "IAOrdering",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IAOrdering-2.11.0.xcframework.zip",
-            checksum: "b4976ed1b0ea7ae0fffa05dfcbd311cd16a0d4c71d958ad2a70b9c74c9812e63"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IAOrdering-2.12.0-beta.368.xcframework.zip",
+            checksum: "d4c91c99989539132e3dd71e09b6db6d32cee448e40df1622f8a45af18f38b8e"
         ),
         .target(
             name: "IAOrderingWrapper",
@@ -101,8 +101,8 @@ let package = Package(
         // IAPharmacy
         .binaryTarget(
             name: "IAPharmacy",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IAPharmacy-2.11.0.xcframework.zip",
-            checksum: "ac5ac8c224ab305dcfab340fdce1805726724a6857c0aeb1af4803891685fd31"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IAPharmacy-2.12.0-beta.368.xcframework.zip",
+            checksum: "fc35de5ce95d798d6d7ebead1de85c3bf80bda72c36e9346a20e06adca6681b6"
         ),
         .target(
             name: "IAPharmacyWrapper",
@@ -117,8 +117,8 @@ let package = Package(
         // IACardLink
         .binaryTarget(
                 name: "IACardLink",
-                url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IACardLink-2.11.0.xcframework.zip",
-                checksum: "5906434e1c7f906a2c02095ebc35aaf8111fcba69f48730e452831c69cfce42c"
+                url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IACardLink-2.12.0-beta.368.xcframework.zip",
+                checksum: "e8718b344325f9c1c4eaa8b8cb65eab23455c0db5167825709a737ec939454cc"
             ),
         .target(
             name: "IACardLinkWrapper",
@@ -134,8 +134,8 @@ let package = Package(
         // IAIntegrations
         .binaryTarget(
             name: "IAIntegrations",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IAIntegrations-2.11.0.xcframework.zip",
-            checksum: "c7b8c1bd69c6f6e2789edf8b4b13464d02e5eeb9c97cdb02930034518fa87c0c"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IAIntegrations-2.12.0-beta.368.xcframework.zip",
+            checksum: "88c4b865a1bc37d427321ff8e78302d30d92172ac433fe185a0c4c6b5b06fa41"
         ),
         .target(
             name: "IAIntegrationsWrapper",
@@ -150,8 +150,8 @@ let package = Package(
         // IAPrescription
         .binaryTarget(
             name: "IAPrescription",
-            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.11.0/IAPrescription-2.11.0.xcframework.zip",
-            checksum: "3697283a8a596335c2b4458391f263c26050bb699d59ff34b891e951d086506f"
+            url: "https://github.com/ihreapotheken/IA-SDK-iOS/releases/download/2.12.0-beta.368/IAPrescription-2.12.0-beta.368.xcframework.zip",
+            checksum: "95a938a9ca5e54412443b0fa9f726de3991f6ceaa046a80c3312e3ed2cea3ff4"
         ),
         .target(
             name: "IAPrescriptionWrapper",
