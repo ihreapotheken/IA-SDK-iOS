@@ -1,3 +1,30 @@
+## 2.12.0
+
+### Features
+- Improved VoiceOver in appointment booking date selection, letting users swipe up or down to move between available dates
+- Improved VoiceOver in appointment booking time selection, letting users swipe up or down to move between available times
+- Improved VoiceOver in the date picker, letting users swipe up or down to move between available dates
+- Improved VoiceOver in appointment booking, the calendar button now explains how to pick a date via the calendar or the date strip
+- Improved VoiceOver on the start screen, with clearer labels and hints for the pharmacy header, search field, appointment, lab test, delivery and product sections
+- Added a confirmation bottom sheet when skipping the medical history questionnaire in vaccination booking, letting users keep filling it in or skip it without sending any answers
+- Added the new global search (enabled per partner via backend configuration), with frequently searched terms, search suggestions that lead to search results or directly to a product, and redesigned search results showing one result per product
+- Added a PZN scanner button to the search bar on the start screen
+- Made the e-mail address mandatory when reporting a problem: a known e-mail is attached automatically, otherwise users must enter one before submitting
+- Replaced the checkout with a new multi-step checkout, letting users choose delivery (incl. scheduling a Botendienst date and timeslot) and payment in separate steps, review the order in a summary and see a new thank you screen
+- Added a warning message when a product with a coupon is added to the cart but the coupon can't be applied (e.g. minimum order value not reached)
+- Added a customizable product grid to the start screen, letting host apps recommend their own products (list of PZNs) above "Aktuelle Angebote", with pharmacy-specific product info and the usual "Mehr laden" and "Alle ansehen" actions
+- Updated the appointment booking overview and thank you screens to show only the event location instead of the pharmacy for events with their own location
+
+### Fixes
+- Fixed VoiceOver reading the cart button and its add/remove announcement incorrectly
+- Fixed the product info button not being reachable with VoiceOver
+- Fixed CardLink showing a misleading "app not in foreground" error when iOS ends the NFC scan before it starts; users now see steps to fix it (remove the phone case, restart the iPhone)
+- Fixed the missing bottom padding of the date picker bottom sheet on Liquid Glass
+
+### Public API changes
+- Added `IACustomProductGrid` (title and PZNs of a host-defined product grid)
+- Added `IASDK.overTheCounter.setStartScreenCustomProductGrid(_:)` to show a custom product grid on the SDK start screen
+
 ## 2.11.0
 
 ### Features
