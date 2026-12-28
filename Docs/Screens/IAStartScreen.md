@@ -58,7 +58,7 @@ try IASDK.overTheCounter.setStartScreenCustomProductGrid(
 - Requires the `IAOverTheCounter` module. Call it after the modules are registered, otherwise `IASDK.overTheCounter` throws an error.
 - Products are shown in the order of the given PZNs. Blank PZNs are ignored, and the grid is shown only if at least one PZN is not blank.
 - Product details (e.g. price and availability) always come from the user's selected pharmacy.
-- The grid is kept in memory only, so set it again on every app start.
+- The grid is kept in memory only, it is not remembered after the app is restarted.
 - You can set it at any time, e.g. once the PZNs have loaded from your backend. If the start screen is already open, it updates.
 - Pass `nil` to remove the grid.
 
