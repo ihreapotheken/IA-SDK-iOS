@@ -78,7 +78,12 @@ This document provides an overview of all public interfaces available in the IA 
 ### User Interface
 - IAProductSearchScreen
 - IAProductGrid
-- 
+
+### Functions (via IASDK.overTheCounter)
+See more details [here](./IAOverTheCounter.md).
+- `clearProductGridCache()`
+- `setStartScreenCustomProductGrid(_ customProductGrid:)`
+
 ## IAOrdering
 
 ### Modules

@@ -16,7 +16,7 @@ Acts as the central hub for the IhreApotheken experience, giving users quick acc
   - `IAPharmacy` (Optional): Tapping pharmacy header opens the pharmacy details screen.
   - `IAOverTheCounter`: 
     - Search bar
-    - Product grids
+    - Product grids, including your own [custom product grid](#custom-product-grid)
   - `IAOrdering` (Optional): 
     - Express delivery section
     - Recent orders section
@@ -43,5 +43,24 @@ TabView {
         .tabItem { Text("Home") }
 }
 ```
+
+## Custom product grid
+You can recommend your own products on the start screen. The grid is shown above "Aktuelle Angebote" and has the same "Mehr laden" and "Alle ansehen" actions as the other product grids there.
+
+```swift
+import IACore
+...
+try IASDK.overTheCounter.setStartScreenCustomProductGrid(
+    IACustomProductGrid(title: "Empfohlene Produkte", pzns: ["03464237", "00958281"])
+)
+```
+
+- Requires the `IAOverTheCounter` module. Call it after the modules are registered, otherwise `IASDK.overTheCounter` throws an error.
+- Products are shown in the order of the given PZNs. Blank PZNs are ignored, and the grid is shown only if at least one PZN is not blank.
+- Product details (e.g. price and availability) always come from the user's selected pharmacy.
+- The grid is kept in memory only, so set it again on every app start.
+- You can set it at any time, e.g. once the PZNs have loaded from your backend. If the start screen is already open, it updates.
+- Pass `nil` to remove the grid.
+
 > [!NOTE]
 > Read [Presentation](./../Presentation.md) in order to understand how IA SDK screens can be presented in your app.  

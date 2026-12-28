@@ -6,6 +6,7 @@ This screen serves as a starting point for product search. It offers following f
 * **Product inquiry**: Enables the user to send an email to pharmacies and inquire about the product.
 * **Cart integration**: The cart is integrated into the list and details if the `IAOrdering` module is set up.
 * **Product scanner**: Users can simply scan the product instead of searching it.
+* **Global Search**: New search experience with frequently searched terms, search suggestions and redesigned search results. It replaces the search screen above when it is enabled for your client in the backend, no changes are needed in your app.
 
 ## Overview
 - Module: `IAOverTheCounter`
@@ -22,6 +23,9 @@ This screen serves as a starting point for product search. It offers following f
 ```swift
 public init()
 ```
+
+**Modifiers**
+- `.focusesOnAppear(_ shouldFocusOnStart: Bool)`: Whether the search field is focused when the screen appears. Default is `true`.
 
 ## Example
 
